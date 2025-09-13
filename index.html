@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prekaj Renovierung - Professionelle Bau- und Renovierungsarbeiten in Hamburg und Schleswig-Holstein</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Header -->
+<header class="header">
+    <div class="container">
+        <div class="header__container">
+            <a href="#" class="header__logo">Prekaj Renovierung</a>
+
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li><a href="#hero" class="header__nav-link">Startseite</a></li>
+                    <li><a href="#services" class="header__nav-link">Leistungen</a></li>
+                    <li><a href="#portfolio" class="header__nav-link">Projekte</a></li>
+                    <li><a href="#contact" class="header__nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__contact">
+                <a href="tel:+4940123456789" class="header__contact-item">
+                    <span>📱</span>
+                    <span>+49 17 664 641 854</span>
+                </a>
+                <a href="mailto:info@prekaj-renovierung.de" class="header__contact-item">
+                    <span>✉️</span>
+                    <span>bigjiprekaj@gmail.com</span>
+                </a>
+            </div>
+
+            <button class="mobile-menu" id="mobileMenuBtn">☰</button>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Navigation -->
+<div class="overlay" id="overlay"></div>
+<nav class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav__close" id="mobileNavClose">×</button>
+    <ul class="mobile-nav__list">
+        <li class="mobile-nav__item"><a href="#hero" class="mobile-nav__link">Startseite</a></li>
+        <li class="mobile-nav__item"><a href="#services" class="mobile-nav__link">Leistungen</a></li>
+        <li class="mobile-nav__item"><a href="#portfolio" class="mobile-nav__link">Projekte</a></li>
+        <li class="mobile-nav__item"><a href="#contact" class="mobile-nav__link">Kontakt</a></li>
+    </ul>
+
+    <div class="mobile-nav__contact">
+        <a href="tel:+4940123456789" class="mobile-nav__contact-item">
+            <span>📱</span>
+            <span>+49 17 664 641 854</span>
+        </a>
+        <a href="mailto:info@prekaj-renovierung.de" class="mobile-nav__contact-item">
+            <span>✉️</span>
+            <span>bigjiprekaj@gmail.com</span>
+        </a>
+        <a href="#contact" class="mobile-nav__contact-item">
+            <span>📍</span>
+            <span>Hamburg 22417, Grote Raak 15</span>
+        </a>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="hero" class="hero">
+    <div class="container">
+        <div class="hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">Prekaj Renovierung</h1>
+                <p class="hero__subtitle">Professionelle Bau- und Renovierungsarbeiten in Hamburg und <br>Schleswig-Holstein</p>
+                <p class="hero__description">
+                    Mit über 10 Jahren Erfahrung bieten wir Ihnen hochwertige Bau- und Renovierungsarbeiten.
+                    Wir arbeiten termintreu, zuverlässig und zu fairen Preisen.
+                </p>
+
+                <div class="hero__actions">
+                    <a href="#contact" class="hero__cta">Kostenlose Beratung</a>
+                    <a href="#portfolio" class="hero__cta hero__cta--secondary">Unsere Projekte</a>
+                </div>
+
+                <div class="hero__quick-contact">
+                    <a href="tel:+4940123456789" class="hero__contact-item">
+                        <div class="hero__contact-icon">📱</div>
+                        <div>
+                            <div style="font-weight: 600;">Sofort anrufen</div>
+                            <div style="font-size: 0.9rem; color: var(--gray);">+49 17 664 641 854</div>
+                        </div>
+                    </a>
+
+                    <a href="mailto:info@prekaj-renovierung.de" class="hero__contact-item">
+                        <div class="hero__contact-icon">✉️</div>
+                        <div>
+                            <div style="font-weight: 600;">E-Mail schreiben</div>
+                            <div style="font-size: 0.9rem; color: var(--gray);">bigjiprekaj@gmail.com</div>
+                        </div>
+                    </a>
+
+                    <a href="#contact" class="hero__contact-item">
+                        <div class="hero__contact-icon">📍</div>
+                        <div>
+                            <div style="font-weight: 600;">Adresse</div>
+                            <div style="font-size: 0.9rem; color: var(--gray);"> Grote Raak 113 <br>Hamburg 22417</div>
+                        </div>
+                    </a>
+
+                    <a href="#contact" class="hero__contact-item">
+                        <div class="hero__contact-icon">⏰</div>
+                        <div>
+                            <div style="font-weight: 600;">Arbeitszeiten</div>
+                            <div style="font-size: 0.9rem; color: var(--gray);">Mo-Fr: 7-18 Uhr</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero__visual">
+                <div class="hero__slide active" style="background-image: url('img/slide-1.jpg')"></div>
+                <div class="hero__slide" style="background-image: url('img/slide-2.jpg')"></div>
+                <div class="hero__slide" style="background-image: url('img/slide-3.jpg')"></div>
+                <div class="hero__slide" style="background-image: url('img/slide-4.jpg')"></div>
+                <div class="hero__slide" style="background-image: url('img/slide-5.jpg')"></div>
+                <div class="hero__slide" style="background-image: url('img/slide-6.jpg')"></div>
+
+                <div class="hero__dots">
+                    <div class="hero__dot active" data-slide="0"></div>
+                    <div class="hero__dot" data-slide="1"></div>
+                    <div class="hero__dot" data-slide="2"></div>
+                    <div class="hero__dot" data-slide="3"></div>
+                    <div class="hero__dot" data-slide="4"></div>
+                    <div class="hero__dot" data-slide="5"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="section services">
+    <div class="container">
+        <h2 class="section__title">Unsere Leistungen</h2>
+        <div class="services__list">
+            <div class="services__item">
+                <div class="services__icon">🎨</div>
+                <div class="services__content">
+                    <h3>Malen & Streichen</h3>
+                    <p>Professionelle Malerarbeiten für Innen- und Außenbereiche mit hochwertigen Farben.</p>
+                </div>
+            </div>
+
+            <div class="services__item">
+                <div class="services__icon">🔧</div>
+                <div class="services__content">
+                    <h3>Spachtelarbeiten</h3>
+                    <p>Glätten und Vorbereitung von Wänden und Decken für perfekte Oberflächen.</p>
+                </div>
+            </div>
+
+            <div class="services__item">
+                <div class="services__icon">🧱</div>
+                <div class="services__content">
+                    <h3>Verputzarbeiten</h3>
+                    <p>Innen- und Außenputz in verschiedenen Techniken und strukturierten Oberflächen.</p>
+                </div>
+            </div>
+
+            <div class="services__item">
+                <div class="services__icon">🏠</div>
+                <div class="services__content">
+                    <h3>Dämmung Außen</h3>
+                    <p>Wärmedämmung für Fassaden zur Steigerung der Energieeffizienz.</p>
+                </div>
+            </div>
+
+            <div class="services__item">
+                <div class="services__icon">🌿</div>
+                <div class="services__content">
+                    <h3>Gartenarbeiten</h3>
+                    <p>Gestaltung und Pflege von Außenanlagen, Terrassen, Wege und Zäune.</p>
+                </div>
+            </div>
+
+            <div class="services__item">
+                <div class="services__icon">🔨</div>
+                <div class="services__content">
+                    <h3>Renovierung</h3>
+                    <p>Komplette Renovierung von Wohnungen und Häusern von der Planung bis zur Übergabe.</p>
+                </div>
+            </div>
+
+            <div class="services__item">
+                <div class="services__icon">⚡</div>
+                <div class="services__content">
+                    <h3>Sanierung</h3>
+                    <p>Umfassende Sanierungsarbeiten für ältere Gebäude nach neuesten Standards.</p>
+                </div>
+            </div>
+
+            <div class="services__item">
+                <div class="services__icon">🏗️</div>
+                <div class="services__content">
+                    <h3>Trockenbau</h3>
+                    <p>Trockenbauarbeiten für Raumaufteilung und Decken - schnell, sauber und flexibel.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio Section HTML -->
+<section id="portfolio" class="section portfolio">
+    <div class="container">
+        <h2 class="section__title"><span>Vor und nach</span> der Renovierung</h2>
+        <div class="portfolio__grid">
+            <div class="block">
+                <div class="comparison">
+                    <div class="el-first">
+                        <div class="comparison-item">
+                            <h3>Vor</h3>
+                            <img src="img/1.jpg" alt="Vor der Renovierung">
+                        </div>
+                    </div>
+                    <div class="el-second">
+                        <div class="comparison-item">
+                            <h3>Nach</h3>
+                            <img src="img/2.jpg" alt="Nach der Renovierung">
+                        </div>
+                    </div>
+                </div>
+                <div class="divider"></div>
+            </div>
+
+            <div class="block">
+                <div class="comparison">
+                    <div class="el-first">
+                        <div class="comparison-item">
+                            <h3>Vor</h3>
+                            <img src="img/4.jpg" alt="Vor der Renovierung">
+                        </div>
+                    </div>
+                    <div class="el-second">
+                        <div class="comparison-item">
+                            <h3>Nach</h3>
+                            <img src="img/3.jpg" alt="Nach der Renovierung">
+                        </div>
+                    </div>
+                </div>
+                <div class="divider"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section contact">
+    <div class="container">
+        <h2 class="section__title">Kontakt</h2>
+        <div class="contact__grid">
+            <div class="contact__item">
+                <div class="contact__icon">📱</div>
+                <h3>Telefon</h3>
+                <p><a href="tel:+4940123456789">+49 17 664 641 854</a></p>
+            </div>
+
+            <div class="contact__item">
+                <div class="contact__icon">✉️</div>
+                <h3>E-Mail</h3>
+                <p><a href="mailto:bigjiprekaj@gmail.com">bigjiprekaj@gmail.com</a></p>
+            </div>
+
+            <div class="contact__item">
+                <div class="contact__icon">📍</div>
+                <h3>Adresse</h3>
+                <p>Grote Raak 113<br>Hamburg 22417</p>
+            </div>
+
+            <div class="contact__item">
+                <div class="contact__icon">⏰</div>
+                <h3>Arbeitszeiten</h3>
+                <p>Mo-Fr: 7:00 - 18:00<br>Sa: 8:00 - 16:00</p>
+            </div>
+        </div>
+
+        <div class="contact__cta">
+            <h3>Bereit für Ihr nächstes Projekt?</h3>
+            <p>Kontaktieren Sie uns für eine kostenlose Beratung und ein unverbindliches Angebot.</p>
+            <a href="tel:+4917664641854" class="contact__cta-btn">Jetzt anrufen</a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2024 Prekaj Renovierung. Alle Rechte vorbehalten.</p>
+        <p>Professionelle Bau- und Renovierungsarbeiten in Hamburg</p>
+    </div>
+</footer>
+
+<!-- Image Modal -->
+<div class="modal" id="imageModal">
+    <div class="modal__content">
+        <button class="modal__close" id="modalClose">×</button>
+        <div class="modal__slider">
+            <img src="" alt="" class="modal__image" id="modalImage">
+            <div class="modal__dots" id="modalDots"></div>
+        </div>
+        <div class="modal__info" id="modalInfo">
+            <h3 id="modalTitle">Projekt Titel</h3>
+            <p id="modalLocation">Projekt Ort</p>
+        </div>
+    </div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
