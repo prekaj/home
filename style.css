@@ -374,6 +374,9 @@ body {
     text-decoration: none;
     color: var(--dark);
     transition: var(--transition);
+    p{
+        text-align: left;
+    }
 }
 
 .hero__contact-item:hover {
